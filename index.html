@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1020">
+<title>365 يوم — رحلتك لنفسك</title>
+<style>
+:root{--bg:#090d18;--panel:#111a2b;--panel2:#151f33;--text:#f4f1ea;--muted:#a7b0c2;--gold:#e7bd75;--line:rgba(255,255,255,.1);--mint:#9bd5c2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--text);font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 15% 0%,#1b2942 0%,transparent 42%),radial-gradient(ellipse at 90% 30%,#202039 0%,transparent 35%),var(--bg);line-height:1.9}
+button{font:inherit;cursor:pointer}.wrap{width:min(980px,calc(100% - 32px));margin:auto;padding:28px 0 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:42px}.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.3px}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#f1d49c,#b77d42);display:grid;place-items:center;color:#101523;font-size:22px;box-shadow:0 8px 28px #d7a85b33}.tag{font-size:12px;color:var(--gold);border:1px solid #e7bd7544;padding:5px 11px;border-radius:30px}
+.hero{text-align:center;margin:0 auto 30px;max-width:720px}.eyebrow{color:var(--gold);font-size:13px;letter-spacing:1px}.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.25;margin:12px 0 14px}.hero h1 span{color:var(--gold)}.hero p{color:var(--muted);font-size:16px;margin:0 auto;max-width:600px}
+.panel{background:linear-gradient(145deg,#151f33ee,#0f1727f2);border:1px solid var(--line);border-radius:26px;box-shadow:0 24px 80px #0005;overflow:hidden}.progress-panel{padding:22px 25px;margin:30px 0 20px}.progress-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.progress-head strong{font-size:15px}.progress-head span{color:var(--gold);font-size:14px}.track{height:9px;background:#ffffff12;border-radius:20px;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#b77d42,#f2d49b);border-radius:20px;transition:width .5s}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat{background:#ffffff08;border:1px solid var(--line);border-radius:17px;padding:14px;text-align:center}.stat b{display:block;font-size:23px;color:var(--gold);line-height:1.4}.stat small{color:var(--muted);font-size:12px}
+.message{padding:clamp(22px,5vw,42px);position:relative}.message:before{content:"“";position:absolute;left:24px;top:0;color:#e7bd751f;font-family:Georgia,serif;font-size:120px;line-height:1}.message-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:24px}.day-pill{color:var(--gold);background:#e7bd7515;border:1px solid #e7bd7533;border-radius:30px;padding:6px 13px;font-size:13px}.date{color:var(--muted);font-size:12px}.message h2{font-size:clamp(22px,4vw,31px);line-height:1.55;margin:0 0 18px}.message-body{color:#d7dce5;font-size:16px;white-space:pre-line}.prompt{margin-top:26px;padding:17px 19px;background:#9bd5c20d;border-right:3px solid var(--mint);border-radius:12px;color:#c8e6dc}.prompt b{color:var(--mint);display:block;margin-bottom:5px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.btn{border:0;border-radius:13px;padding:12px 19px;font-weight:700;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(135deg,#f0d29a,#c28b4d);color:#171725;box-shadow:0 8px 24px #c28b4d2b}.secondary{background:#ffffff0b;border:1px solid var(--line);color:var(--text)}.note{text-align:center;color:var(--muted);font-size:12px;margin:17px 0 0}
+.start{padding:30px;text-align:center}.start h2{margin:0 0 8px;font-size:25px}.start p{color:var(--muted);max-width:560px;margin:0 auto 20px}.start .btn{min-width:190px}.hidden{display:none!important}
+.footer{text-align:center;color:#788399;font-size:12px;margin-top:35px}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#1c2a40;border:1px solid var(--line);padding:10px 17px;border-radius:30px;color:#fff;transition:.25s;pointer-events:none;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:560px){.wrap{width:min(100% - 22px,980px);padding-top:18px}.top{margin-bottom:30px}.progress-panel{padding:17px}.stats{gap:8px}.stat{padding:10px 5px}.stat b{font-size:20px}.message-top{align-items:flex-start;flex-direction:column}.actions .btn{flex:1}.hero p{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="brandmark">✦</div><span>365 يوم <span style="color:var(--gold)">لنفسك</span></span></div>
+    <div class="tag">رحلة صغيرة… تغيير كبير</div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">مساحة هادئة لك أنت</div>
+    <h1>كل يوم فرصة<br><span>تبدأ من جديد</span></h1>
+    <p>365 رسالة تذكّرك بقوتك، وتمنحك أملًا جديدًا، وتساعدك تمشي خطوة بخطوة نحو النسخة اللي تتمنى تكونها.</p>
+  </section>
+
+  <section id="welcome" class="panel start">
+    <div style="font-size:34px;color:var(--gold);margin-bottom:5px">☀</div>
+    <h2>مستعد تبدأ رحلتك؟</h2>
+    <p>أول ما تبدأ، هتكون رسالتك الأولى متاحة. وبعدها هتفتح رسالة واحدة جديدة كل يوم، علشان تدي كل معنى وقته.</p>
+    <button class="btn primary" id="startBtn">ابدأ رحلتي — اليوم الأول</button>
+    <div class="note">بداية الرحلة محفوظة على هذا الجهاز فقط.</div>
+  </section>
+
+  <main id="journey" class="hidden">
+    <section class="panel progress-panel">
+      <div class="progress-head"><strong>رحلتك خلال 365 يوم</strong><span id="progressLabel">اليوم 1 من 365</span></div>
+      <div class="track"><div class="fill" id="progressFill"></div></div>
+      <div class="stats">
+        <div class="stat"><b id="dayStat">1</b><small>يوم الرحلة</small></div>
+        <div class="stat"><b id="leftStat">364</b><small>يوم متبقّي</small></div>
+        <div class="stat"><b id="percentStat">0%</b><small>نسبة التقدّم</small></div>
+      </div>
+    </section>
+
+    <article class="panel message">
+      <div class="message-top"><span class="day-pill" id="dayPill">رسالة اليوم الأول</span><span class="date" id="dateLabel"></span></div>
+      <h2 id="messageTitle"></h2>
+      <div class="message-body" id="messageBody"></div>
+      <div class="prompt"><b>خطوة صغيرة لليوم</b><span id="dailyAction"></span></div>
+      <div class="actions">
+        <button class="btn primary" id="copyBtn">انسخ رسالة اليوم</button>
+        <button class="btn secondary" id="resetBtn">إعادة ضبط الرحلة</button>
+      </div>
+      <p class="note" id="unlockNote">ارجع بكرة علشان تلاقي رسالة جديدة مستنياك.</p>
+    </article>
+  </main>
+  <footer class="footer">افتكر: مش مطلوب منك تكون كامل… المطلوب منك ما تستسلمش لنفسك. ✦</footer>
+</div>
+<div class="toast" id="toast">تم النسخ</div>
+<script>
+const beginnings = [
+"يمكن تكون مش في المكان اللي كنت بتحلم توصله، لكن ده مش معناه إنك واقف. أحيانًا التقدم بيكون هادي لدرجة إنك ما بتلاحظوش، لكنه موجود في كل مرة بتختار تحاول من جديد.",
+"ما تقيسش قيمتك بسرعة وصولك. لكل إنسان توقيته وطريقه، والمقارنة المستمرة بتسرق منك متعة الطريق. ركّز في خطوتك الحالية، فهي الجزء الوحيد اللي تقدر تتحكم فيه الآن.",
+"في أيام هتحس فيها إن الحماس اختفى، وده طبيعي. الحماس شعور بيتغير، لكن القرار اللي بتاخده لنفسك يقدر يفضل ثابت حتى في الأيام العادية والصعبة.",
+"أنت مش مطالب تثبت لأي حد إنك تستحق النجاح. قيمتك موجودة قبل أي إنجاز، وأحلامك تستحق منك المحاولة لأنك أنت اللي هتعيش أثرها.",
+"كل بداية حقيقية فيها قدر من الخوف وعدم الوضوح. ما تستناش الطريق كله ينور علشان تتحرك؛ أحيانًا الخطوة الأولى هي اللي بتكشف لك الخطوة اللي بعدها.",
+"افتكر المرات اللي عديت فيها من ظروف كنت فاكر إنها أكبر منك. وجودك هنا دليل إن عندك قدرة على التحمّل والتعلّم، حتى لو نسيت ده في لحظة تعب.",
+"مش كل تأخير خسارة، ومش كل تغيير معناه إنك رجعت للصفر. ممكن تكون بتتعلم، أو بتعيد ترتيب أولوياتك، أو بتختار طريقًا أنسب ليك.",
+"عامل نفسك برحمة. أنت بتتعلم حاجات كتير لأول مرة، ومن حقك تغلط وتراجع وتبدأ تاني من غير ما تحوّل كل غلطة لحكم نهائي على نفسك.",
+"الأمل مش إن كل حاجة تبقى سهلة؛ الأمل إنك تفضل شايف احتمالًا للتحسن، وتاخد بالأسباب، وتدي لنفسك فرصة حقيقية بدل ما تستسلم للتوقعات السيئة.",
+"في فرق كبير بين الراحة والاستسلام. خُد استراحة لما تحتاج، نام كويس، اطلب المساعدة، وبعدها ارجع بخطوة صغيرة. الحفاظ على نفسك جزء من الرحلة."
+];
+const themes = [
+["الثقة بالنفس","الثقة مش إنك تكون متأكد إنك هتكسب كل مرة؛ الثقة إنك عارف إنك تقدر تتعامل مع النتيجة، تتعلم منها، وتحاول مرة تانية."],
+["الصبر","الحاجات المهمة غالبًا بتحتاج وقت. زي البذرة اللي بتكبر بعيد عن عينك، في تغييرات بتحصل جواك قبل ما تظهر للناس. ما تستعجلش الثمرة وتنساش تسقي البذرة."],
+["الشجاعة","الشجاعة مش غياب الخوف، لكنها إنك ما تسيبش الخوف يختار حياتك بدل منك. ابدأ وأنت متردد لو لازم، وخلي الحركة الصغيرة تكسر رهبة البداية."],
+["الأمل","مهما كان يومك تقيل، فهو يوم واحد مش حكم على عمرك كله. بكرة مساحة جديدة، واللي تقدر تعمله النهارده—even لو بسيط—ممكن يفتح باب ما كنتش شايفه."],
+["الاستمرارية","الإنجاز الكبير غالبًا نتيجة أفعال صغيرة اتكررت. مش لازم تعمل كل حاجة النهارده؛ اختار عادة واحدة تقدر تحافظ عليها، وخلي التكرار أقوى من الاندفاع."],
+["تقبّل الذات","ما تخليش أخطاءك تختصر صورتك عن نفسك. أنت أكبر من موقف صعب، وأوسع من قرار ندمت عليه. خُد الدرس، أصلح اللي تقدر عليه، واسمح لنفسك تكمل."],
+["الامتنان","وسط الحاجات اللي لسه ما وصلتلهاش، فيه حاجات تستحق إنك تلاحظها: فرصة، شخص داعم، مهارة اتعلمتها، أو حتى قدرتك إنك تقوم وتحاول. الامتنان مش إنكار للصعب؛ هو توازن للنظرة."],
+["التركيز","طاقتك محدودة، فاختار بعناية الحاجة اللي تستحقها. مش كل صوت محتاج رد، ومش كل مقارنة تستحق انتباهك. ارجع لأولوياتك واسأل نفسك: إيه أهم خطوة دلوقتي؟"],
+["التغيير","مش لازم تستنى لحظة مثالية علشان تغيّر اتجاهك. قرار صغير واعي ممكن يكون بداية مختلفة. اسمح لنفسك تعدّل الخطة لما تتعلم معلومات جديدة عن نفسك وعن الطريق."],
+["السلام الداخلي","مش كل حاجة خارج سيطرتك لازم تستهلك قلبك. اعمل اللي عليك بصدق، وميّز بين مسؤوليتك وبين أشياء مش بإيدك. الهدوء أحيانًا بيبدأ من التخلي عن محاولة التحكم في كل شيء."]
+];
+const actions = [
+"اكتب هدفًا واحدًا مهمًا ليك، وحدد أصغر خطوة تقدر تعملها ناحيته خلال 15 دقيقة.",
+"قول لنفسك جملة مشجعة زي ما كنت هتقولها لشخص بتحبه، واكتبها في مكان تشوفه.",
+"ابعد عن مقارنة واحدة بتتعبك النهارده، وركّز على حاجة واحدة اتحسنت فيك عن الشهر اللي فات.",
+"خصص عشر دقائق لترتيب مساحة صغيرة حواليك؛ أحيانًا ترتيب الخارج بيساعد العقل يهدأ.",
+"ابدأ مهمة مأجلها لمدة خمس دقائق فقط. مش مطلوب تخلصها كلها؛ المطلوب تكسر حاجز البداية.",
+"اكتب حاجة واحدة ممتن ليها، وحاجة واحدة تقدر تعملها علشان يومك يبقى أحسن.",
+"خد استراحة حقيقية من الشاشة، اتحرك شوية، واشرب مياه. جسمك شريك أساسي في رحلتك.",
+"اطلب مساعدة أو نصيحة من شخص تثق فيه لو فيه حاجة شايلها لوحدك.",
+"راجع تقدمك من غير جلد ذات: إيه اللي نفع؟ إيه اللي محتاج يتغير؟ وإيه الخطوة التالية؟",
+"قبل ما تنام، افتكر موقفًا تصرفت فيه بشجاعة أو صبر، حتى لو محدش لاحظه غيرك."
+];
+const closings = [
+"خليك فاكر إن خطوة صغيرة بإخلاص أحسن من خطة عظيمة تفضل مؤجلة. أنت بتبني حياة، مش بتسابق حد.",
+"ما تحكمش على الرحلة من يوم واحد. استمر بهدوء، واسمح للتجربة إنها تعلمك بدل ما تخوفك.",
+"أنت تستحق فرصة جديدة، ومش لازم تكون نسخة مثالية علشان تبدأ. ابدأ باللي عندك ومن مكانك الحالي.",
+"خلي هدفك النهارده إنك تكون أقرب قليلًا للشخص اللي تحب تكونه. القليل المستمر بيصنع فرقًا حقيقيًا.",
+"خد نفسًا عميقًا، وافتكر إنك مش مطالب تحل حياتك كلها في يوم واحد. خطوة واحدة تكفي الآن."
+];
+function makeMessage(day){
+  const a=beginnings[(day-1)%beginnings.length];
+  const theme=themes[(day*7+Math.floor(day/3))%themes.length];
+  const c=closings[(day*3)%closings.length];
+  const action=actions[(day*7+Math.floor(day/5))%actions.length];
+  const titleOptions=[
+    `اليوم ${day}: ${theme[0]} تبدأ من قرار صغير`,
+    `رسالة ليك: ${theme[0]} مش محتاجة الكمال`,
+    `افتكر النهارده: ${theme[0]}`,
+    `خطوة جديدة نحو نفسك — اليوم ${day}`
+  ];
+  return {title:titleOptions[day%titleOptions.length],body:`${a}\n\nخلينا نتكلم النهارده عن ${theme[0]}. ${theme[1]}\n\nجرّب تبص لنفسك من زاوية أهدى: أنت شخص بيتعلم وبيتغير، ومش مطلوب منك تعرف كل الإجابات دلوقتي. لما تواجه عقبة، اسأل نفسك إيه الجزء الصغير اللي تقدر تتعامل معاه بدل ما تشوف المشكلة كلها مرة واحدة. ولو احتجت ترتاح، ارتاح من غير إحساس بالذنب؛ الراحة الواعية بتساعدك تكمل.\n\n${c}`,action};
+}
+const $=id=>document.getElementById(id);
+const KEY="365days_journey_start_v1";
+function localDateString(d){return new Intl.DateTimeFormat("ar-EG",{day:"numeric",month:"long",year:"numeric"}).format(d)}
+function getDay(start){
+ const now=new Date(); const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+ const first=new Date(start.getFullYear(),start.getMonth(),start.getDate());
+ return Math.max(1,Math.min(365,Math.floor((today-first)/86400000)+1));
+}
+function showJourney(){
+ const raw=localStorage.getItem(KEY);
+ if(!raw){$("welcome").classList.remove("hidden");$("journey").classList.add("hidden");return;}
+ const start=new Date(raw); if(Number.isNaN(start.getTime())){localStorage.removeItem(KEY);showJourney();return;}
+ $("welcome").classList.add("hidden");$("journey").classList.remove("hidden");
+ const day=getDay(start),m=makeMessage(day),left=365-day,pct=Math.round(day/365*100);
+ $("progressLabel").textContent=`اليوم ${day} من 365`;
+ $("progressFill").style.width=pct+"%";
+ $("dayStat").textContent=day;$("leftStat").textContent=left;$("percentStat").textContent=pct+"%";
+ $("dayPill").textContent=`رسالة اليوم ${day}`;
+ $("dateLabel").textContent=localDateString(new Date());
+ $("messageTitle").textContent=m.title;$("messageBody").textContent=m.body;$("dailyAction").textContent=m.action;
+ $("unlockNote").textContent=day===365?"وصلت لآخر يوم في الرحلة. خليك فخور بكل خطوة قطعتها.":"ارجع بكرة علشان تلاقي رسالة جديدة مستنياك.";
+}
+$("startBtn").addEventListener("click",()=>{localStorage.setItem(KEY,new Date().toISOString());showJourney();window.scrollTo({top:0,behavior:"smooth"});});
+$("copyBtn").addEventListener("click",async()=>{
+ const text=$("messageTitle").textContent+"\n\n"+$("messageBody").textContent+"\n\nخطوة صغيرة لليوم:\n"+$("dailyAction").textContent;
+ try{await navigator.clipboard.writeText(text);$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),1800);}
+ catch(e){const t=document.createElement("textarea");t.value=text;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();$("toast").textContent="تم النسخ";$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),1800);}
+});
+$("resetBtn").addEventListener("click",()=>{if(confirm("هل أنت متأكد إنك عايز تبدأ الرحلة من جديد؟ هيتم مسح تاريخ البداية من هذا الجهاز.")){localStorage.removeItem(KEY);showJourney();window.scrollTo({top:0,behavior:"smooth"});}});
+showJourney();
+</script>
+</body>
+</html>
